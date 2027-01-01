@@ -1,0 +1,1 @@
+Streams YAML subtitle timing files in constant memory to pull CSS custom property tokens and write sorted CSV lines. Designed for large caption archives without loading full trees.
